@@ -16,6 +16,7 @@ a <- load_data("spillover") %>%
   theme_paper() + theme(legend.position = "top", legend.justification = "left")
 
 rows <- c("overall, eligible" = "Overall effect: all who\ncould work from home",
+          "total, eligible" = "Total effect: assigned\nto work from home",
           "indirect, not eligible" = "Indirect effect: cannot\nwork from home",
           "indirect, eligible" = "Indirect effect: could work\nfrom home, not assigned")
 set.seed(1)
@@ -36,8 +37,8 @@ b <- ggplot(trials, aes(averted, row)) +
   geom_segment(data = means, aes(xend = averted, y = row - .17, yend = row + .17), linewidth = .7, colour = INK) +
   scale_colour_manual(values = c(TEAL, GREY), name = NULL) +
   guides(colour = guide_legend(ncol = 1, override.aes = list(size = 2, alpha = 1))) +
-  scale_y_continuous(breaks = 1:3, labels = unname(rows), expand = expansion(add = .5)) +
+  scale_y_continuous(breaks = seq_along(rows), labels = unname(rows), expand = expansion(add = .5)) +
   labs(x = "Infections averted per 1,000, at 50% coverage", y = NULL, tag = "B") +
   theme_paper() + theme(legend.position = "top", legend.justification = "left")
 
-save_figure(a + b + plot_layout(widths = c(.68, 1.32)), "fig3_spillover", 178, 62)
+save_figure(a + b + plot_layout(widths = c(.68, 1.32)), "fig3_spillover", 178, 74)
