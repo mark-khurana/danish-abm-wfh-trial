@@ -1,0 +1,21 @@
+measures:
+  - name: north_jutland_workplaces
+    layer: colleague
+    who: lives_or_works
+    start: "2020-11-09"
+    end: "2020-11-19"
+    municipalities: {810: 0.712, 813: 0.819, 860: 0.780, 849: 0.724, 787: 0.839, 820: 0.763, 825: 0.773}
+  - name: north_jutland_schools_grades_5_8
+    layer: classmate
+    who: lives
+    birth_year: [2006, 2009]
+    start: "2020-11-09"
+    end: "2020-11-16"
+    municipalities: {810: 0.0, 813: 0.0, 860: 0.0, 849: 0.0, 787: 0.0, 820: 0.0, 825: 0.0}
+  - name: north_jutland_upper_secondary_half
+    layer: classmate
+    who: lives
+    birth_year: [2001, 2004]
+    start: "2020-11-09"
+    end: "2020-11-23"
+    municipalities: {810: 0.5, 813: 0.5, 860: 0.5, 849: 0.5, 787: 0.5, 820: 0.5, 825: 0.5}

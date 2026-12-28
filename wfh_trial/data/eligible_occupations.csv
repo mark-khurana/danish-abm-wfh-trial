@@ -1,0 +1,138 @@
+level,isco08,title,telework_index,eligible,reason
+3,111,Legislators and senior officials,1.000,1,index >= 0.75
+3,112,Managing directors and chief executives,1.000,1,index >= 0.75
+3,121,Business services and administration managers,1.000,1,index >= 0.75
+3,122,"Sales, marketing and development managers",1.000,1,index >= 0.75
+3,131,"Production managers in agriculture, forestry and fisheries",0.000,0,index < 0.75
+3,132,"Manufacturing, mining, construction, and distribution managers",0.179,0,index < 0.75
+3,133,Information and communications technology service managers,1.000,1,index >= 0.75
+3,134,Professional services managers,1.000,1,index >= 0.75
+3,141,Hotel and restaurant managers,0.970,0,hospitality: on site with guests (index 0.970)
+3,142,Retail and wholesale trade managers,0.067,0,index < 0.75
+3,143,Other services managers,0.887,1,index >= 0.75
+3,211,Physical and earth science professionals,0.232,0,index < 0.75
+3,212,"Mathematicians, actuaries and statisticians",1.000,1,index >= 0.75
+3,213,Life science professionals,0.260,0,index < 0.75
+3,214,Engineering professionals (excluding electrotechnology),0.250,0,index < 0.75
+3,215,Electrotechnology engineers,0.000,0,index < 0.75
+3,216,"Architects, planners, surveyors and designers",0.376,0,index < 0.75
+3,221,Medical doctors,0.392,0,health: below cut-off
+3,222,Nursing and Midwifery Professionals,0.000,0,health: below cut-off
+3,225,Veterinarians,0.000,0,health: below cut-off
+3,226,Other health professionals,0.587,0,health: below cut-off
+3,231,University and higher education teachers,0.495,0,index < 0.75
+3,232,Vocational education teachers,1.000,0,teaching: schools open in comparator
+3,233,Secondary education teachers,1.000,0,teaching: schools open in comparator
+3,234,Primary school and early childhood teachers,0.612,0,index < 0.75
+3,235,Other teaching professionals,0.860,0,teaching: schools open in comparator
+3,241,Finance professionals,1.000,1,index >= 0.75
+3,242,Administration professionals,0.971,1,index >= 0.75
+3,243,"Sales, marketing and public relations professionals",1.000,1,index >= 0.75
+3,251,Software and applications developers and analysts,1.000,1,index >= 0.75
+3,252,Database and network professionals,1.000,1,index >= 0.75
+3,261,Legal professionals,1.000,1,index >= 0.75
+3,262,"Librarians, archivists and curators",1.000,1,index >= 0.75
+3,263,Social and religious professionals,0.977,1,index >= 0.75
+3,264,"Authors, journalists and linguists",1.000,1,index >= 0.75
+3,265,Creative and performing artists,0.339,0,index < 0.75
+3,311,Physical and engineering science technicians,0.007,0,index < 0.75
+3,312,"Mining, manufacturing and construction supervisors",0.000,0,index < 0.75
+3,313,Process control technicians,0.019,0,index < 0.75
+3,314,Life science technicians and related associate professionals,0.630,0,index < 0.75
+3,315,Ship and aircraft controllers and technicians,0.091,0,index < 0.75
+3,321,Medical and pharmaceutical technicians,0.000,0,health: below cut-off
+3,322,Nursing and midwifery associate professionals,0.000,0,health: below cut-off
+3,324,Veterinary technicians and assistants,0.000,0,health: below cut-off
+3,325,Other health associate professionals,0.347,0,health: below cut-off
+3,331,Financial and mathematical associate professionals,0.997,1,index >= 0.75
+3,332,Sales and purchasing agents and brokers,1.000,1,index >= 0.75
+3,333,Business services agents,1.000,1,index >= 0.75
+3,334,Administrative and specialised secretaries,1.000,1,index >= 0.75
+3,335,Regulatory government associate professionals,0.526,0,index < 0.75
+3,341,"Legal, social and religious associate professionals",1.000,1,index >= 0.75
+3,342,Sports and fitness workers,0.044,0,index < 0.75
+3,343,"Artistic, cultural and culinary associate professionals",0.110,0,index < 0.75
+3,351,Information and communications technology operations and user support technicians,0.934,1,index >= 0.75
+3,352,Telecommunications and broadcasting technicians,0.000,0,index < 0.75
+3,411,General office clerks,1.000,1,index >= 0.75
+3,412,Secretaries (general),1.000,1,index >= 0.75
+3,413,Keyboard operators,1.000,1,index >= 0.75
+3,421,"Tellers, money collectors and related clerks",0.929,1,index >= 0.75
+3,422,Client information workers,1.000,1,index >= 0.75
+3,431,Numerical clerks,1.000,1,index >= 0.75
+3,432,Material-recording and transport clerks,0.399,0,index < 0.75
+3,441,Other clerical support workers,0.819,1,index >= 0.75
+3,511,"Travel attendants, conductors and guides",0.730,0,index < 0.75
+3,512,Cooks,0.000,0,index < 0.75
+3,513,Waiters and bartenders,0.000,0,index < 0.75
+3,514,"Hairdressers, beauticians and related workers",0.000,0,index < 0.75
+3,515,Building and housekeeping supervisors,0.000,0,index < 0.75
+3,516,Other personal services workers,0.324,0,index < 0.75
+3,521,Street and market salespersons,0.000,0,index < 0.75
+3,522,Shop salespersons,0.042,0,index < 0.75
+3,523,Cashiers and ticket clerks,0.101,0,index < 0.75
+3,524,Other sales workers,0.327,0,index < 0.75
+3,531,Child care workers and teachers’ aides,0.000,0,index < 0.75
+3,532,Personal care workers in health services,0.000,0,index < 0.75
+3,541,Protective services workers,0.396,0,index < 0.75
+3,611,Market gardeners and crop growers,0.000,0,index < 0.75
+3,612,Animal producers,0.000,0,index < 0.75
+3,613,Mixed crop and animal producers,0.000,0,index < 0.75
+3,621,Forestry and related workers,0.000,0,index < 0.75
+3,622,"Fishery workers, hunters and trappers",0.000,0,index < 0.75
+3,711,Building frame and related trades workers,0.000,0,index < 0.75
+3,712,Building finishers and related trades workers,0.000,0,index < 0.75
+3,713,"Painters, building structure cleaners and related trades workers",0.000,0,index < 0.75
+3,721,"Sheet and structural metal workers, moulders and welders, and related workers",0.000,0,index < 0.75
+3,722,"Blacksmiths, toolmakers and related trades workers",0.000,0,index < 0.75
+3,723,Machinery mechanics and repairers,0.000,0,index < 0.75
+3,731,Handicraft workers,0.000,0,index < 0.75
+3,732,Printing trades workers,0.335,0,index < 0.75
+3,741,Electrical equipment installers and repairers,0.000,0,index < 0.75
+3,742,Electronics and telecommunications installers and repairers,0.000,0,index < 0.75
+3,751,Food processing and related trades workers,0.003,0,index < 0.75
+3,752,"Wood treaters, cabinet-makers and related trades workers",0.000,0,index < 0.75
+3,753,Garment and related trades workers,0.000,0,index < 0.75
+3,754,Other craft and related workers,0.000,0,index < 0.75
+3,811,Mining and mineral processing plant operators,0.000,0,index < 0.75
+3,812,Metal processing and finishing plant operators,0.000,0,index < 0.75
+3,813,Chemical and photographic products plant and machine operators,0.000,0,index < 0.75
+3,814,"Rubber, plastic and paper products machine operators",0.000,0,index < 0.75
+3,815,"Textile, fur and leather products machine operators",0.252,0,index < 0.75
+3,816,Food and related products machine operators,0.000,0,index < 0.75
+3,817,Wood processing and papermaking plant operators,0.000,0,index < 0.75
+3,818,Other stationary plant and machine operators,0.000,0,index < 0.75
+3,821,Assemblers,0.000,0,index < 0.75
+3,831,Locomotive engine drivers and related workers,0.000,0,index < 0.75
+3,832,"Car, van and motorcycle drivers",0.000,0,index < 0.75
+3,833,Heavy truck and bus drivers,0.000,0,index < 0.75
+3,834,Mobile plant operators,0.000,0,index < 0.75
+3,835,Ships’ deck crews and related workers,0.000,0,index < 0.75
+3,911,"Domestic, hotel and office cleaners and helpers",0.000,0,index < 0.75
+3,912,"Vehicle, window, laundry and other hand cleaning workers",0.000,0,index < 0.75
+3,921,"Agricultural, forestry and fishery labourers",0.000,0,index < 0.75
+3,931,Mining and construction labourers,0.000,0,index < 0.75
+3,932,Manufacturing labourers,0.000,0,index < 0.75
+3,933,Transport and storage labourers,0.000,0,index < 0.75
+3,941,Food preparation assistants,0.000,0,index < 0.75
+3,951,Street and related service workers,0.000,0,index < 0.75
+3,952,Street vendors (excluding food),0.000,0,index < 0.75
+3,961,Refuse workers,0.000,0,index < 0.75
+3,962,Other elementary workers,0.283,0,index < 0.75
+4,1341,Child Care Services Managers,,0,excluded within an eligible group: care setting stays open
+4,1342,Health Services Managers,,0,excluded within an eligible group: health setting stays open
+4,1343,Aged Care Services Managers,,0,excluded within an eligible group: care setting stays open
+4,1345,Education Managers,,0,excluded within an eligible group: schools stay open
+4,1431,"Sports, Recreation and Cultural Centre Managers",,0,excluded within an eligible group: venue stays open
+4,2612,Judges,,0,excluded within an eligible group: courts sit in person
+4,2622,Librarians and Related Information Professionals,,0,excluded within an eligible group: libraries stay open
+4,2636,Religious Professionals,,0,excluded within an eligible group: services held in person
+4,3344,Medical Secretaries,,0,excluded within an eligible group: health setting stays open
+4,3413,Religious Associate Professionals,,0,excluded within an eligible group: services held in person
+4,4211,Bank Tellers and Related Clerks,,0,excluded within an eligible group: counter service
+4,4212,"Bookmakers, Croupiers and Related Gaming Workers",,0,excluded within an eligible group: counter service
+4,4213,Pawnbrokers and Money-lenders,,0,excluded within an eligible group: counter service
+4,4224,Hotel Receptionists,,0,excluded within an eligible group: front desk
+4,4226,Receptionists (general),,0,excluded within an eligible group: front desk
+4,4411,Library Clerks,,0,excluded within an eligible group: libraries stay open
+4,4412,Mail Carriers and Sorting Clerks,,0,excluded within an eligible group: delivery and sorting in person

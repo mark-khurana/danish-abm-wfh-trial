@@ -1,0 +1,14 @@
+# AgentTorch is installed separately, without its optional dependencies:
+#   pip install --no-deps agent-torch==0.6.0
+torch>=2.2,<2.16
+torch_geometric>=2.5
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+pyarrow>=14
+omegaconf>=2.3
+networkx>=3.2
+psutil
+pyyaml
+matplotlib>=3.8
+pytest

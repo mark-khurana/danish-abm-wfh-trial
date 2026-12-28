@@ -1,0 +1,9 @@
+household_size,outcome,median,lower,upper
+2,confirmed cases,0.118494,0.114805,0.122481
+2,infections,0.182953,0.175961,0.189314
+3,confirmed cases,0.0934075,0.0882358,0.0973113
+3,infections,0.163437,0.154586,0.170842
+4,confirmed cases,0.0894125,0.0852001,0.0929997
+4,infections,0.162632,0.1564,0.168574
+5+,confirmed cases,0.0915811,0.0865479,0.0951305
+5+,infections,0.16936,0.161407,0.176913

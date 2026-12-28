@@ -1,0 +1,16 @@
+measure,income,mean,lower,upper
+averted_assigned_per1000,missing,0.156568,0.0256713,0.288867
+averted_not_assigned_per1000,missing,0.824887,0.297127,1.40866
+eligible_pct,missing,3.09908,3.08335,3.1135
+averted_assigned_per1000,Q1,0.262428,0.122875,0.421183
+averted_not_assigned_per1000,Q1,1.89232,1.1074,2.76237
+eligible_pct,Q1,4.63535,4.63,4.64297
+averted_assigned_per1000,Q2,0.34452700000000003,0.237191,0.486377
+averted_not_assigned_per1000,Q2,1.89209,1.28495,2.62484
+eligible_pct,Q2,6.75341,6.74759,6.75974
+averted_assigned_per1000,Q3,0.663033,0.526,0.831532
+averted_not_assigned_per1000,Q3,2.34655,1.66898,3.23541
+eligible_pct,Q3,12.6796,12.6698,12.6876
+averted_assigned_per1000,Q4,1.3386,1.09746,1.69052
+averted_not_assigned_per1000,Q4,2.818,2.01183,3.88186
+eligible_pct,Q4,23.826,23.8121,23.8366

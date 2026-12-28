@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.venv/
+synthetic_population/
+register_population/
+demo_output/
+figures/output/
+*.pt
+*.npz
+*.parquet

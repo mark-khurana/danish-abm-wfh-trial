@@ -1,0 +1,54 @@
+start_date: "2020-09-01"
+end_date: "2020-12-08"
+
+variant:
+  name: wild_type
+
+seasonal: {kind: sinusoidal, amplitude: 0.267, peak_day: 0}
+
+infectiousness:
+  profile_mean: 5.20
+  profile_sd: 1.96
+  presymptomatic_ratio: 2.21
+  mean_interactions_uniform: 3.0
+  clinical_fraction_by_age: [0.29, 0.21, 0.27, 0.33, 0.40, 0.49, 0.63, 0.69]
+  subclinical_infectiousness: 0.35
+
+latent_period: {mean: 5.48, ci95: [1.7, 11.5]}
+
+onset_to_test: {mean: 2, ci95: [0, 4]}
+
+generation_time: {mean: 5.20, ci95: [3.78, 6.78]}
+
+infectious_period: {mean: 5.0, ci95: [3.0, 8.0]}
+
+death_delay: {mean: 17.8, ci95: [16.9, 19.2]}
+
+ifr: {mean: 0.0032, ci95: [0.0028, 0.0037]}
+
+ihr: {mean: 0.0232, ci95: [0.0211, 0.0253]}
+
+hospitalization_delay: {mean: 6, ci95: [3, 10]}
+
+age_ifr_multiplier: [0.0029, 0.0029, 0.0137, 0.0460, 0.1409, 0.3810, 1.1007, 6.3119]
+age_ihr_multiplier: [0.002, 0.002, 0.006, 0.013, 0.017, 0.035, 0.071, 0.1811]
+
+immunity_waning: {mean: 365, ci95: [240, 540]}
+
+reinfection_susceptibility: {mean: 0.0, ci95: [0.0, 0.05]}
+
+vaccination:
+  enabled: false
+
+npis: denmark_historical
+
+testing:
+  sensitivity: {mean: 0.85}
+  specificity: {mean: 0.9997}
+  sensitivity_by_stage: {exposed: 0.39, infectious: 0.85}
+  ascertainment_elasticity: {mean: 0.538, ci95: [0.339, 0.745]}
+  symptomatic_priority: {mean: 4.77}
+  isolation_duration: 7
+  isolation_reduction: {mean: 0.85}
+  isolation_reduction_fixed: true
+  isolation_in_transmission: true

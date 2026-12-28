@@ -1,0 +1,39 @@
+# Demonstration on the invented population from synthetic/make_population.py
+population:
+  dir: synthetic_population
+  network_file: networks/0.csv          # absent: the per-layer files are read
+  num_agents: auto
+ground_truth:
+  dir: wfh_trial/data/ssi_ground_truth  # Statens Serum Institut, public national series
+  real_population: 5837213              # Statistics Denmark, FOLK1A, 1 October 2020
+simulation:
+  start_date: "2020-09-01"
+  end_date: "2020-12-08"
+  fit_end_date: "2020-12-18"
+  start_doy: 244
+  no_vaccination: true                  # first doses in Denmark: 27 December 2020
+  prior_immunity_scale: 0.170           # share of infections before 1 September that were confirmed
+  seed_ascertainment: 0.488             # the same share for the infections that start the run
+  npi_profile: denmark_autumn2020
+  r2_shape_rt_csv: wfh_trial/epidemia/output/rt_daily.csv
+  telework: {mode: weighted, source: disco, shape: window_mean}
+  importation_per_day: 10
+  spatial_weights: [0.555, 0.348, 0.097]   # community contact: municipality, region, country
+  container_degree_alpha: 1.0
+  workplace_share: 0.22
+  uncertainty_scales:
+    R_scale_cv: 0.0032
+    M_scale_cv: 0.068
+    H_scale_cv: 0.047
+    source: "renewal-model posterior, 1 September to 8 December 2020"
+  trial:
+    time_zero: "2020-10-19"
+    eligibility: disco                  # wfh_trial/data/eligible_occupations_4digit.csv
+    strata_file: wfh_trial/data/municipality_strata_2020Q4.csv
+    exclude: []
+individual_data:
+  test_data_csv: synthetic_population/events/tests.parquet
+municipality_ground_truth:
+  cases_csv: wfh_trial/data/ssi_ground_truth/Municipality_cases_time_series.csv
+  tested_csv: wfh_trial/data/ssi_ground_truth/Municipality_tested_persons_time_series.csv
+precomputed: {}

@@ -1,0 +1,43 @@
+coverage,effect,group,estimand,averted,lower,upper
+25,direct,eligible workers,trial estimate,7.10246,5.4974,8.99527
+25,direct,eligible workers,effect,7.10246,5.4974,8.99527
+25,indirect,eligible workers,trial estimate,1.12469,-4.21099,5.81818
+25,indirect,eligible workers,effect,2.59915,1.67372,3.64039
+25,total,eligible workers,trial estimate,8.22715,2.44093,13.8146
+25,total,eligible workers,effect,9.77807,8.47522,11.2956
+25,overall,eligible workers,trial estimate,2.8999,-2.46117,7.81697
+25,overall,eligible workers,effect,4.39343,3.47283,5.52653
+25,indirect,not eligible 0-19,trial estimate,0.46891,-1.61139,2.42384
+25,indirect,not eligible 0-19,effect,0.89727,0.622895,1.2322
+25,indirect,not eligible 20-69,trial estimate,0.596988,-4.09534,4.98273
+25,indirect,not eligible 20-69,effect,1.482,0.977031,2.02456
+25,indirect,not eligible 70+,trial estimate,0.204336,-1.14983,1.43874
+25,indirect,not eligible 70+,effect,0.498883,0.32618,0.698345
+50,direct,eligible workers,trial estimate,6.12109,4.9101,7.54676
+50,direct,eligible workers,effect,6.12109,4.9101,7.54676
+50,indirect,eligible workers,trial estimate,1.82221,-3.30535,6.16414
+50,indirect,eligible workers,effect,4.77365,3.14041,6.60224
+50,total,eligible workers,trial estimate,7.9433,2.42263,13.3123
+50,total,eligible workers,effect,10.9524,9.32618,13.1828
+50,overall,eligible workers,trial estimate,4.8826,-0.397146,9.70711
+50,overall,eligible workers,effect,7.863,6.30204,9.87196
+50,indirect,not eligible 0-19,trial estimate,0.747043,-1.20169,2.64111
+50,indirect,not eligible 0-19,effect,1.63495,1.18414,2.26015
+50,indirect,not eligible 20-69,trial estimate,0.980886,-3.45401,5.17487
+50,indirect,not eligible 20-69,effect,2.72234,1.85441,3.75834
+50,indirect,not eligible 70+,trial estimate,0.341059,-0.935569,1.56898
+50,indirect,not eligible 70+,effect,0.902248,0.6484,1.2568
+75,direct,eligible workers,trial estimate,5.24233,3.82043,6.85135
+75,direct,eligible workers,effect,5.24233,3.82043,6.85135
+75,indirect,eligible workers,trial estimate,2.35679,-2.44761,6.80304
+75,indirect,eligible workers,effect,6.5722,4.5108,9.15153
+75,total,eligible workers,trial estimate,7.59912,2.14466,12.9507
+75,total,eligible workers,effect,11.8898,10.0301,14.2654
+75,overall,eligible workers,trial estimate,6.28783,1.04409,11.3055
+75,overall,eligible workers,effect,10.5598,8.7058,12.9687
+75,indirect,not eligible 0-19,trial estimate,0.961599,-0.986947,2.81786
+75,indirect,not eligible 0-19,effect,2.24814,1.66997,3.00686
+75,indirect,not eligible 20-69,trial estimate,1.26992,-2.94209,5.33153
+75,indirect,not eligible 20-69,effect,3.75321,2.59286,4.97436
+75,indirect,not eligible 70+,trial estimate,0.447481,-0.786549,1.67776
+75,indirect,not eligible 70+,effect,1.24449,0.915761,1.64601

@@ -1,0 +1,10 @@
+coverage,population,reduction_pct,lower,upper
+25,smallest third,5.0874,3.10535,7.24578
+25,middle third,5.08963,3.32111,7.1509
+25,largest third,5.66674,4.01389,7.26683
+50,smallest third,9.30203,6.40405,12.3244
+50,middle third,9.39374,6.74805,12.7187
+50,largest third,10.3645,7.61145,12.9705
+75,smallest third,12.894,9.41721,16.9891
+75,middle third,13.0172,9.73561,16.4741
+75,largest third,14.2483,10.6968,17.8251

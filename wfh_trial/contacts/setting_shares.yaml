@@ -1,0 +1,12 @@
+# Target share of transmission by setting (SI Appendix, Table S3).
+settings:
+  household:  {share: 0.333, lo: 0.28, hi: 0.40}
+  schools:    {share: 0.12, lo: 0.08, hi: 0.20}
+  workplaces: {share: 0.12, lo: 0.08, hi: 0.20}     # set to 0.22 by workplace_share in the study configuration
+  family:     {share: 0.04, lo: 0.01, hi: 0.10}
+  community:  {share: 0.39, lo: 0.25, hi: 0.50}
+fit:
+  share_weight: 20.0
+  age_structure_weight: 1.0
+  exclude_from_age_fit: [schools]
+  workplaces_first_band_decade: 1

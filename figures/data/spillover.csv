@@ -1,0 +1,19 @@
+community_contact,municipalities,coverage,averted,lower,upper
+commuting,control,25,0.8832,0.561496,1.24423
+commuting,intervention,25,1.5347,1.06694,2.05414
+within municipality,control,25,0.846532,0.588439,1.17171
+within municipality,intervention,25,1.62497,1.14086,2.20683
+nationwide,control,25,0.875392,0.584446,1.19488
+nationwide,intervention,25,1.39712,0.94337,1.89142
+commuting,control,50,1.63402,1.13331,2.12623
+commuting,intervention,50,2.79011,1.95285,3.78745
+within municipality,control,50,1.57227,1.12395,2.06945
+within municipality,intervention,50,2.94117,2.05381,3.95978
+nationwide,control,50,1.62801,1.16386,2.11792
+nationwide,intervention,50,2.54264,1.78545,3.37847
+commuting,control,75,2.28598,1.69368,2.92694
+commuting,intervention,75,3.81275,2.77369,5.03344
+within municipality,control,75,2.20527,1.64966,2.80468
+within municipality,intervention,75,4.01128,2.94464,5.3691700000000004
+nationwide,control,75,2.27207,1.69012,2.91382
+nationwide,intervention,75,3.48573,2.52473,4.58265

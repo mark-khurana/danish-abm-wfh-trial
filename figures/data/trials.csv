@@ -1,0 +1,601 @@
+comparison,estimand,draw,averted
+"indirect, eligible",effect,0,3.72061
+"indirect, eligible",effect,1,3.49545
+"indirect, eligible",effect,2,4.03643
+"indirect, eligible",effect,3,5.86189
+"indirect, eligible",effect,4,5.28773
+"indirect, eligible",effect,5,6.99035
+"indirect, eligible",effect,6,3.93353
+"indirect, eligible",effect,7,4.2875
+"indirect, eligible",effect,8,5.62967
+"indirect, eligible",effect,9,5.26727
+"indirect, eligible",effect,10,5.68359
+"indirect, eligible",effect,11,5.5612
+"indirect, eligible",effect,12,4.37571
+"indirect, eligible",effect,13,6.62755
+"indirect, eligible",effect,14,5.29953
+"indirect, eligible",effect,15,5.34867
+"indirect, eligible",effect,16,3.32153
+"indirect, eligible",effect,17,6.12261
+"indirect, eligible",effect,18,3.39327
+"indirect, eligible",effect,19,3.39753
+"indirect, eligible",effect,20,4.5376
+"indirect, eligible",effect,21,6.57426
+"indirect, eligible",effect,22,4.81762
+"indirect, eligible",effect,23,6.42665
+"indirect, eligible",effect,24,6.52111
+"indirect, eligible",effect,25,3.70833
+"indirect, eligible",effect,26,5.60357
+"indirect, eligible",effect,27,6.35034
+"indirect, eligible",effect,28,5.19774
+"indirect, eligible",effect,29,5.77651
+"indirect, eligible",effect,30,3.61714
+"indirect, eligible",effect,31,3.08716
+"indirect, eligible",effect,32,4.98047
+"indirect, eligible",effect,33,3.66017
+"indirect, eligible",effect,34,6.05286
+"indirect, eligible",effect,35,6.37026
+"indirect, eligible",effect,36,5.9559
+"indirect, eligible",effect,37,5.87857
+"indirect, eligible",effect,38,3.19627
+"indirect, eligible",effect,39,6.24376
+"indirect, eligible",effect,40,4.62889
+"indirect, eligible",effect,41,5.42935
+"indirect, eligible",effect,42,3.95626
+"indirect, eligible",effect,43,3.09878
+"indirect, eligible",effect,44,7.11798
+"indirect, eligible",effect,45,4.33054
+"indirect, eligible",effect,46,5.54356
+"indirect, eligible",effect,47,4.81333
+"indirect, eligible",effect,48,3.78987
+"indirect, eligible",effect,49,4.70895
+"indirect, eligible",effect,50,4.00451
+"indirect, eligible",effect,51,5.22626
+"indirect, eligible",effect,52,5.66411
+"indirect, eligible",effect,53,3.82349
+"indirect, eligible",effect,54,5.83919
+"indirect, eligible",effect,55,5.32719
+"indirect, eligible",effect,56,6.37231
+"indirect, eligible",effect,57,4.23918
+"indirect, eligible",effect,58,3.58995
+"indirect, eligible",effect,59,3.5251
+"indirect, eligible",effect,60,5.35451
+"indirect, eligible",effect,61,3.78017
+"indirect, eligible",effect,62,4.15405
+"indirect, eligible",effect,63,6.0303
+"indirect, eligible",effect,64,5.48922
+"indirect, eligible",effect,65,3.65322
+"indirect, eligible",effect,66,4.34144
+"indirect, eligible",effect,67,3.64778
+"indirect, eligible",effect,68,4.30889
+"indirect, eligible",effect,69,3.0411
+"indirect, eligible",effect,70,3.65766
+"indirect, eligible",effect,71,3.18643
+"indirect, eligible",effect,72,5.05848
+"indirect, eligible",effect,73,4.01909
+"indirect, eligible",effect,74,3.71359
+"indirect, eligible",effect,75,4.07687
+"indirect, eligible",effect,76,3.55875
+"indirect, eligible",effect,77,5.67491
+"indirect, eligible",effect,78,5.86109
+"indirect, eligible",effect,79,4.20356
+"indirect, eligible",effect,80,3.85726
+"indirect, eligible",effect,81,6.26547
+"indirect, eligible",effect,82,3.64668
+"indirect, eligible",effect,83,5.31608
+"indirect, eligible",effect,84,5.914
+"indirect, eligible",effect,85,6.1611
+"indirect, eligible",effect,86,3.22496
+"indirect, eligible",effect,87,4.97275
+"indirect, eligible",effect,88,3.69212
+"indirect, eligible",effect,89,3.91541
+"indirect, eligible",effect,90,4.60218
+"indirect, eligible",effect,91,3.44384
+"indirect, eligible",effect,92,4.32261
+"indirect, eligible",effect,93,5.07091
+"indirect, eligible",effect,94,5.63
+"indirect, eligible",effect,95,4.08217
+"indirect, eligible",effect,96,4.10043
+"indirect, eligible",effect,97,5.13128
+"indirect, eligible",effect,98,3.96987
+"indirect, eligible",effect,99,6.00791
+"indirect, eligible",trial estimate,0,3.50068
+"indirect, eligible",trial estimate,1,4.79918
+"indirect, eligible",trial estimate,2,5.28912
+"indirect, eligible",trial estimate,3,-1.15006
+"indirect, eligible",trial estimate,4,-1.33052
+"indirect, eligible",trial estimate,5,-1.89673
+"indirect, eligible",trial estimate,6,3.21384
+"indirect, eligible",trial estimate,7,4.38615
+"indirect, eligible",trial estimate,8,-0.597673
+"indirect, eligible",trial estimate,9,-2.09757
+"indirect, eligible",trial estimate,10,-1.5071
+"indirect, eligible",trial estimate,11,-3.35292
+"indirect, eligible",trial estimate,12,5.56364
+"indirect, eligible",trial estimate,13,-2.62518
+"indirect, eligible",trial estimate,14,0.442169
+"indirect, eligible",trial estimate,15,-0.831289
+"indirect, eligible",trial estimate,16,6.13301
+"indirect, eligible",trial estimate,17,-1.46153
+"indirect, eligible",trial estimate,18,4.86379
+"indirect, eligible",trial estimate,19,4.58302
+"indirect, eligible",trial estimate,20,-2.23587
+"indirect, eligible",trial estimate,21,-2.05946
+"indirect, eligible",trial estimate,22,4.36681
+"indirect, eligible",trial estimate,23,-1.3954
+"indirect, eligible",trial estimate,24,-0.626424
+"indirect, eligible",trial estimate,25,4.35779
+"indirect, eligible",trial estimate,26,-0.677257
+"indirect, eligible",trial estimate,27,-0.946843
+"indirect, eligible",trial estimate,28,0.202037
+"indirect, eligible",trial estimate,29,-0.991897
+"indirect, eligible",trial estimate,30,4.30668
+"indirect, eligible",trial estimate,31,5.09112
+"indirect, eligible",trial estimate,32,-1.79042
+"indirect, eligible",trial estimate,33,3.54252
+"indirect, eligible",trial estimate,34,-3.17002
+"indirect, eligible",trial estimate,35,-1.47264
+"indirect, eligible",trial estimate,36,-3.25277
+"indirect, eligible",trial estimate,37,-2.58261
+"indirect, eligible",trial estimate,38,5.36397
+"indirect, eligible",trial estimate,39,-1.12134
+"indirect, eligible",trial estimate,40,5.01621
+"indirect, eligible",trial estimate,41,-3.4386
+"indirect, eligible",trial estimate,42,6.1923
+"indirect, eligible",trial estimate,43,4.50243
+"indirect, eligible",trial estimate,44,-1.37071
+"indirect, eligible",trial estimate,45,2.61169
+"indirect, eligible",trial estimate,46,-1.13964
+"indirect, eligible",trial estimate,47,0.801736
+"indirect, eligible",trial estimate,48,5.21176
+"indirect, eligible",trial estimate,49,4.18059
+"indirect, eligible",trial estimate,50,5.83797
+"indirect, eligible",trial estimate,51,0.745667
+"indirect, eligible",trial estimate,52,-1.33282
+"indirect, eligible",trial estimate,53,1.28601
+"indirect, eligible",trial estimate,54,-1.36378
+"indirect, eligible",trial estimate,55,0.354375
+"indirect, eligible",trial estimate,56,-1.11
+"indirect, eligible",trial estimate,57,4.5162
+"indirect, eligible",trial estimate,58,5.51447
+"indirect, eligible",trial estimate,59,4.92052
+"indirect, eligible",trial estimate,60,-3.54484
+"indirect, eligible",trial estimate,61,6.81786
+"indirect, eligible",trial estimate,62,3.44097
+"indirect, eligible",trial estimate,63,-0.182666
+"indirect, eligible",trial estimate,64,1.2349
+"indirect, eligible",trial estimate,65,2.73914
+"indirect, eligible",trial estimate,66,2.77529
+"indirect, eligible",trial estimate,67,6.0137
+"indirect, eligible",trial estimate,68,4.54474
+"indirect, eligible",trial estimate,69,3.69086
+"indirect, eligible",trial estimate,70,5.4316
+"indirect, eligible",trial estimate,71,5.80165
+"indirect, eligible",trial estimate,72,0.258667
+"indirect, eligible",trial estimate,73,2.3689
+"indirect, eligible",trial estimate,74,2.99594
+"indirect, eligible",trial estimate,75,5.07785
+"indirect, eligible",trial estimate,76,2.56325
+"indirect, eligible",trial estimate,77,-1.04173
+"indirect, eligible",trial estimate,78,-1.86992
+"indirect, eligible",trial estimate,79,3.6176
+"indirect, eligible",trial estimate,80,5.28351
+"indirect, eligible",trial estimate,81,0.53527
+"indirect, eligible",trial estimate,82,6.07697
+"indirect, eligible",trial estimate,83,-0.97879
+"indirect, eligible",trial estimate,84,-1.34119
+"indirect, eligible",trial estimate,85,-1.84542e-4
+"indirect, eligible",trial estimate,86,5.9849
+"indirect, eligible",trial estimate,87,-0.736709
+"indirect, eligible",trial estimate,88,3.48473
+"indirect, eligible",trial estimate,89,5.0397
+"indirect, eligible",trial estimate,90,4.89168
+"indirect, eligible",trial estimate,91,4.16643
+"indirect, eligible",trial estimate,92,5.54066
+"indirect, eligible",trial estimate,93,8.12119
+"indirect, eligible",trial estimate,94,-1.19644
+"indirect, eligible",trial estimate,95,4.38141
+"indirect, eligible",trial estimate,96,3.65532
+"indirect, eligible",trial estimate,97,0.145423
+"indirect, eligible",trial estimate,98,4.67354
+"indirect, eligible",trial estimate,99,-1.00834
+"indirect, not eligible",effect,0,1.78706
+"indirect, not eligible",effect,1,1.81488
+"indirect, not eligible",effect,2,1.73375
+"indirect, not eligible",effect,3,2.55873
+"indirect, not eligible",effect,4,2.22218
+"indirect, not eligible",effect,5,2.92866
+"indirect, not eligible",effect,6,1.82204
+"indirect, not eligible",effect,7,1.95029
+"indirect, not eligible",effect,8,2.34028
+"indirect, not eligible",effect,9,2.50437
+"indirect, not eligible",effect,10,2.51882
+"indirect, not eligible",effect,11,2.43529
+"indirect, not eligible",effect,12,1.92442
+"indirect, not eligible",effect,13,2.8481
+"indirect, not eligible",effect,14,2.44239
+"indirect, not eligible",effect,15,2.46045
+"indirect, not eligible",effect,16,1.47067
+"indirect, not eligible",effect,17,2.62844
+"indirect, not eligible",effect,18,1.54687
+"indirect, not eligible",effect,19,1.55078
+"indirect, not eligible",effect,20,2.00608
+"indirect, not eligible",effect,21,2.80104
+"indirect, not eligible",effect,22,2.14242
+"indirect, not eligible",effect,23,2.59138
+"indirect, not eligible",effect,24,2.81251
+"indirect, not eligible",effect,25,1.70113
+"indirect, not eligible",effect,26,2.37206
+"indirect, not eligible",effect,27,3.1248
+"indirect, not eligible",effect,28,2.30339
+"indirect, not eligible",effect,29,2.46575
+"indirect, not eligible",effect,30,1.69978
+"indirect, not eligible",effect,31,1.41959
+"indirect, not eligible",effect,32,2.23444
+"indirect, not eligible",effect,33,1.6094
+"indirect, not eligible",effect,34,2.68631
+"indirect, not eligible",effect,35,2.81593
+"indirect, not eligible",effect,36,2.68067
+"indirect, not eligible",effect,37,2.885
+"indirect, not eligible",effect,38,1.48114
+"indirect, not eligible",effect,39,2.82917
+"indirect, not eligible",effect,40,2.28297
+"indirect, not eligible",effect,41,2.72916
+"indirect, not eligible",effect,42,1.89692
+"indirect, not eligible",effect,43,1.53742
+"indirect, not eligible",effect,44,3.06531
+"indirect, not eligible",effect,45,2.01848
+"indirect, not eligible",effect,46,2.51053
+"indirect, not eligible",effect,47,2.16021
+"indirect, not eligible",effect,48,1.8114
+"indirect, not eligible",effect,49,2.24616
+"indirect, not eligible",effect,50,1.91679
+"indirect, not eligible",effect,51,2.27135
+"indirect, not eligible",effect,52,2.34339
+"indirect, not eligible",effect,53,1.7811
+"indirect, not eligible",effect,54,2.50563
+"indirect, not eligible",effect,55,2.38674
+"indirect, not eligible",effect,56,3.04028
+"indirect, not eligible",effect,57,2.01303
+"indirect, not eligible",effect,58,1.63069
+"indirect, not eligible",effect,59,1.57016
+"indirect, not eligible",effect,60,2.46199
+"indirect, not eligible",effect,61,1.75446
+"indirect, not eligible",effect,62,2.00363
+"indirect, not eligible",effect,63,2.7773
+"indirect, not eligible",effect,64,2.48068
+"indirect, not eligible",effect,65,1.90583
+"indirect, not eligible",effect,66,2.15078
+"indirect, not eligible",effect,67,1.57036
+"indirect, not eligible",effect,68,2.03166
+"indirect, not eligible",effect,69,1.47683
+"indirect, not eligible",effect,70,1.53034
+"indirect, not eligible",effect,71,1.49246
+"indirect, not eligible",effect,72,2.2382
+"indirect, not eligible",effect,73,1.67421
+"indirect, not eligible",effect,74,1.90962
+"indirect, not eligible",effect,75,1.79232
+"indirect, not eligible",effect,76,1.51583
+"indirect, not eligible",effect,77,2.48468
+"indirect, not eligible",effect,78,2.82508
+"indirect, not eligible",effect,79,1.97811
+"indirect, not eligible",effect,80,1.81811
+"indirect, not eligible",effect,81,2.65319
+"indirect, not eligible",effect,82,1.77026
+"indirect, not eligible",effect,83,2.36593
+"indirect, not eligible",effect,84,2.54269
+"indirect, not eligible",effect,85,2.48407
+"indirect, not eligible",effect,86,1.49912
+"indirect, not eligible",effect,87,2.05
+"indirect, not eligible",effect,88,1.83912
+"indirect, not eligible",effect,89,1.70477
+"indirect, not eligible",effect,90,2.07188
+"indirect, not eligible",effect,91,1.6634
+"indirect, not eligible",effect,92,1.92791
+"indirect, not eligible",effect,93,2.36516
+"indirect, not eligible",effect,94,2.51989
+"indirect, not eligible",effect,95,1.78699
+"indirect, not eligible",effect,96,1.83679
+"indirect, not eligible",effect,97,2.21666
+"indirect, not eligible",effect,98,1.80909
+"indirect, not eligible",effect,99,2.60249
+"indirect, not eligible",trial estimate,0,3.01438
+"indirect, not eligible",trial estimate,1,3.12301
+"indirect, not eligible",trial estimate,2,3.3153
+"indirect, not eligible",trial estimate,3,-2.07649
+"indirect, not eligible",trial estimate,4,-1.59154
+"indirect, not eligible",trial estimate,5,-2.88274
+"indirect, not eligible",trial estimate,6,2.44909
+"indirect, not eligible",trial estimate,7,1.67891
+"indirect, not eligible",trial estimate,8,-1.39597
+"indirect, not eligible",trial estimate,9,-2.034
+"indirect, not eligible",trial estimate,10,-2.0197
+"indirect, not eligible",trial estimate,11,-2.28109
+"indirect, not eligible",trial estimate,12,2.6555
+"indirect, not eligible",trial estimate,13,-2.92303
+"indirect, not eligible",trial estimate,14,0.103378
+"indirect, not eligible",trial estimate,15,-1.08044
+"indirect, not eligible",trial estimate,16,2.857
+"indirect, not eligible",trial estimate,17,-1.12809
+"indirect, not eligible",trial estimate,18,2.95039
+"indirect, not eligible",trial estimate,19,3.44024
+"indirect, not eligible",trial estimate,20,-1.71707
+"indirect, not eligible",trial estimate,21,-1.564
+"indirect, not eligible",trial estimate,22,1.66
+"indirect, not eligible",trial estimate,23,-1.46372
+"indirect, not eligible",trial estimate,24,-1.16816
+"indirect, not eligible",trial estimate,25,2.00035
+"indirect, not eligible",trial estimate,26,0.135293
+"indirect, not eligible",trial estimate,27,-1.55067
+"indirect, not eligible",trial estimate,28,-0.894878
+"indirect, not eligible",trial estimate,29,-1.11052
+"indirect, not eligible",trial estimate,30,2.93979
+"indirect, not eligible",trial estimate,31,2.99589
+"indirect, not eligible",trial estimate,32,-2.06837
+"indirect, not eligible",trial estimate,33,2.83594
+"indirect, not eligible",trial estimate,34,-2.01156
+"indirect, not eligible",trial estimate,35,-1.87235
+"indirect, not eligible",trial estimate,36,-2.85432
+"indirect, not eligible",trial estimate,37,-2.00264
+"indirect, not eligible",trial estimate,38,3.92377
+"indirect, not eligible",trial estimate,39,-1.5761
+"indirect, not eligible",trial estimate,40,2.83428
+"indirect, not eligible",trial estimate,41,-2.94123
+"indirect, not eligible",trial estimate,42,3.85709
+"indirect, not eligible",trial estimate,43,3.84757
+"indirect, not eligible",trial estimate,44,-1.96252
+"indirect, not eligible",trial estimate,45,1.16465
+"indirect, not eligible",trial estimate,46,-1.587
+"indirect, not eligible",trial estimate,47,-0.137111
+"indirect, not eligible",trial estimate,48,3.54843
+"indirect, not eligible",trial estimate,49,1.82588
+"indirect, not eligible",trial estimate,50,2.10321
+"indirect, not eligible",trial estimate,51,0.0127271
+"indirect, not eligible",trial estimate,52,-0.88407
+"indirect, not eligible",trial estimate,53,0.61414
+"indirect, not eligible",trial estimate,54,-0.340992
+"indirect, not eligible",trial estimate,55,-0.0329484
+"indirect, not eligible",trial estimate,56,-1.0731
+"indirect, not eligible",trial estimate,57,1.32915
+"indirect, not eligible",trial estimate,58,3.7244
+"indirect, not eligible",trial estimate,59,3.5814
+"indirect, not eligible",trial estimate,60,-3.57167
+"indirect, not eligible",trial estimate,61,4.03559
+"indirect, not eligible",trial estimate,62,1.57314
+"indirect, not eligible",trial estimate,63,-1.98212
+"indirect, not eligible",trial estimate,64,0.303522
+"indirect, not eligible",trial estimate,65,0.755931
+"indirect, not eligible",trial estimate,66,2.1229
+"indirect, not eligible",trial estimate,67,5.05461
+"indirect, not eligible",trial estimate,68,2.88498
+"indirect, not eligible",trial estimate,69,2.5504
+"indirect, not eligible",trial estimate,70,4.2802
+"indirect, not eligible",trial estimate,71,4.36653
+"indirect, not eligible",trial estimate,72,-1.08807
+"indirect, not eligible",trial estimate,73,2.64397
+"indirect, not eligible",trial estimate,74,1.64869
+"indirect, not eligible",trial estimate,75,3.22096
+"indirect, not eligible",trial estimate,76,2.50198
+"indirect, not eligible",trial estimate,77,-1.63313
+"indirect, not eligible",trial estimate,78,-2.28574
+"indirect, not eligible",trial estimate,79,2.54246
+"indirect, not eligible",trial estimate,80,2.98424
+"indirect, not eligible",trial estimate,81,-0.348816
+"indirect, not eligible",trial estimate,82,3.19885
+"indirect, not eligible",trial estimate,83,-0.780632
+"indirect, not eligible",trial estimate,84,-1.84873
+"indirect, not eligible",trial estimate,85,0.381782
+"indirect, not eligible",trial estimate,86,4.53909
+"indirect, not eligible",trial estimate,87,0.176097
+"indirect, not eligible",trial estimate,88,1.79099
+"indirect, not eligible",trial estimate,89,4.34148
+"indirect, not eligible",trial estimate,90,2.96507
+"indirect, not eligible",trial estimate,91,2.82569
+"indirect, not eligible",trial estimate,92,2.60906
+"indirect, not eligible",trial estimate,93,4.19345
+"indirect, not eligible",trial estimate,94,-1.90489
+"indirect, not eligible",trial estimate,95,2.82276
+"indirect, not eligible",trial estimate,96,3.64267
+"indirect, not eligible",trial estimate,97,-0.278134
+"indirect, not eligible",trial estimate,98,2.99795
+"indirect, not eligible",trial estimate,99,-1.91927
+"overall, eligible",effect,0,6.81834
+"overall, eligible",effect,1,6.68642
+"overall, eligible",effect,2,7.15437
+"overall, eligible",effect,3,8.9679
+"overall, eligible",effect,4,7.93878
+"overall, eligible",effect,5,10.0399
+"overall, eligible",effect,6,7.1775
+"overall, eligible",effect,7,7.25929
+"overall, eligible",effect,8,8.18308
+"overall, eligible",effect,9,8.13277
+"overall, eligible",effect,10,8.63366
+"overall, eligible",effect,11,8.16435
+"overall, eligible",effect,12,7.18911
+"overall, eligible",effect,13,9.94842
+"overall, eligible",effect,14,7.92949
+"overall, eligible",effect,15,7.9574
+"overall, eligible",effect,16,6.22678
+"overall, eligible",effect,17,9.05402
+"overall, eligible",effect,18,6.36136
+"overall, eligible",effect,19,6.66528
+"overall, eligible",effect,20,7.36779
+"overall, eligible",effect,21,9.74221
+"overall, eligible",effect,22,8.08311
+"overall, eligible",effect,23,9.38274
+"overall, eligible",effect,24,9.78745
+"overall, eligible",effect,25,6.80577
+"overall, eligible",effect,26,8.27516
+"overall, eligible",effect,27,9.42629
+"overall, eligible",effect,28,8.06413
+"overall, eligible",effect,29,8.47717
+"overall, eligible",effect,30,6.76263
+"overall, eligible",effect,31,6.19317
+"overall, eligible",effect,32,7.51091
+"overall, eligible",effect,33,6.38745
+"overall, eligible",effect,34,8.50089
+"overall, eligible",effect,35,9.54163
+"overall, eligible",effect,36,8.98772
+"overall, eligible",effect,37,8.97535
+"overall, eligible",effect,38,6.5413
+"overall, eligible",effect,39,9.78361
+"overall, eligible",effect,40,8.02218
+"overall, eligible",effect,41,9.01726
+"overall, eligible",effect,42,7.21763
+"overall, eligible",effect,43,6.57922
+"overall, eligible",effect,44,10.4448
+"overall, eligible",effect,45,7.38482
+"overall, eligible",effect,46,8.68894
+"overall, eligible",effect,47,7.64341
+"overall, eligible",effect,48,6.91324
+"overall, eligible",effect,49,8.07754
+"overall, eligible",effect,50,7.60591
+"overall, eligible",effect,51,8.03145
+"overall, eligible",effect,52,8.54369
+"overall, eligible",effect,53,7.21667
+"overall, eligible",effect,54,8.72288
+"overall, eligible",effect,55,8.10733
+"overall, eligible",effect,56,9.50972
+"overall, eligible",effect,57,7.10364
+"overall, eligible",effect,58,6.88898
+"overall, eligible",effect,59,6.8326
+"overall, eligible",effect,60,8.21643
+"overall, eligible",effect,61,7.13101
+"overall, eligible",effect,62,7.08177
+"overall, eligible",effect,63,9.14797
+"overall, eligible",effect,64,8.45012
+"overall, eligible",effect,65,6.90827
+"overall, eligible",effect,66,7.67417
+"overall, eligible",effect,67,6.96008
+"overall, eligible",effect,68,7.86016
+"overall, eligible",effect,69,6.24837
+"overall, eligible",effect,70,7.08153
+"overall, eligible",effect,71,6.72992
+"overall, eligible",effect,72,8.2828
+"overall, eligible",effect,73,7.15361
+"overall, eligible",effect,74,7.11782
+"overall, eligible",effect,75,7.13791
+"overall, eligible",effect,76,6.72579
+"overall, eligible",effect,77,8.53405
+"overall, eligible",effect,78,9.11662
+"overall, eligible",effect,79,7.40925
+"overall, eligible",effect,80,7.04195
+"overall, eligible",effect,81,9.44004
+"overall, eligible",effect,82,6.69972
+"overall, eligible",effect,83,8.04078
+"overall, eligible",effect,84,8.716
+"overall, eligible",effect,85,9.18574
+"overall, eligible",effect,86,6.69555
+"overall, eligible",effect,87,7.90761
+"overall, eligible",effect,88,6.66851
+"overall, eligible",effect,89,7.40858
+"overall, eligible",effect,90,7.60882
+"overall, eligible",effect,91,6.84251
+"overall, eligible",effect,92,7.2341
+"overall, eligible",effect,93,8.33965
+"overall, eligible",effect,94,8.41083
+"overall, eligible",effect,95,7.38508
+"overall, eligible",effect,96,7.71837
+"overall, eligible",effect,97,8.021
+"overall, eligible",effect,98,7.45673
+"overall, eligible",effect,99,8.87404
+"overall, eligible",trial estimate,0,6.50366
+"overall, eligible",trial estimate,1,7.94048
+"overall, eligible",trial estimate,2,8.80077
+"overall, eligible",trial estimate,3,1.94088
+"overall, eligible",trial estimate,4,1.13378
+"overall, eligible",trial estimate,5,1.20585
+"overall, eligible",trial estimate,6,6.54549
+"overall, eligible",trial estimate,7,7.29855
+"overall, eligible",trial estimate,8,2.41517
+"overall, eligible",trial estimate,9,0.756338
+"overall, eligible",trial estimate,10,1.08678
+"overall, eligible",trial estimate,11,-0.817747
+"overall, eligible",trial estimate,12,7.72713
+"overall, eligible",trial estimate,13,0.0427493
+"overall, eligible",trial estimate,14,3.21832
+"overall, eligible",trial estimate,15,1.28211
+"overall, eligible",trial estimate,16,9.00461
+"overall, eligible",trial estimate,17,1.92086
+"overall, eligible",trial estimate,18,7.57459
+"overall, eligible",trial estimate,19,7.72311
+"overall, eligible",trial estimate,20,0.511469
+"overall, eligible",trial estimate,21,0.804565
+"overall, eligible",trial estimate,22,7.52815
+"overall, eligible",trial estimate,23,1.5883
+"overall, eligible",trial estimate,24,2.79637
+"overall, eligible",trial estimate,25,7.15505
+"overall, eligible",trial estimate,26,2.43322
+"overall, eligible",trial estimate,27,1.51334
+"overall, eligible",trial estimate,28,2.89868
+"overall, eligible",trial estimate,29,1.77472
+"overall, eligible",trial estimate,30,7.78749
+"overall, eligible",trial estimate,31,7.71068
+"overall, eligible",trial estimate,32,0.843542
+"overall, eligible",trial estimate,33,6.84837
+"overall, eligible",trial estimate,34,-0.449121
+"overall, eligible",trial estimate,35,2.0319
+"overall, eligible",trial estimate,36,-0.339701
+"overall, eligible",trial estimate,37,0.323086
+"overall, eligible",trial estimate,38,8.72135
+"overall, eligible",trial estimate,39,2.0334
+"overall, eligible",trial estimate,40,7.86428
+"overall, eligible",trial estimate,41,0.0200397
+"overall, eligible",trial estimate,42,9.10342
+"overall, eligible",trial estimate,43,7.99752
+"overall, eligible",trial estimate,44,1.92178
+"overall, eligible",trial estimate,45,6.00848
+"overall, eligible",trial estimate,46,2.0411
+"overall, eligible",trial estimate,47,3.36948
+"overall, eligible",trial estimate,48,8.4852
+"overall, eligible",trial estimate,49,7.92664
+"overall, eligible",trial estimate,50,8.92304
+"overall, eligible",trial estimate,51,3.35169
+"overall, eligible",trial estimate,52,1.92335
+"overall, eligible",trial estimate,53,4.87143
+"overall, eligible",trial estimate,54,1.88742
+"overall, eligible",trial estimate,55,3.19648
+"overall, eligible",trial estimate,56,2.26959
+"overall, eligible",trial estimate,57,7.18564
+"overall, eligible",trial estimate,58,8.80428
+"overall, eligible",trial estimate,59,8.37243
+"overall, eligible",trial estimate,60,-0.93627
+"overall, eligible",trial estimate,61,10.1907
+"overall, eligible",trial estimate,62,6.01324
+"overall, eligible",trial estimate,63,2.98129
+"overall, eligible",trial estimate,64,3.96444
+"overall, eligible",trial estimate,65,6.01618
+"overall, eligible",trial estimate,66,6.55247
+"overall, eligible",trial estimate,67,9.52018
+"overall, eligible",trial estimate,68,7.8581
+"overall, eligible",trial estimate,69,6.79894
+"overall, eligible",trial estimate,70,8.66845
+"overall, eligible",trial estimate,71,9.87624
+"overall, eligible",trial estimate,72,2.89231
+"overall, eligible",trial estimate,73,5.78455
+"overall, eligible",trial estimate,74,6.77705
+"overall, eligible",trial estimate,75,8.0301
+"overall, eligible",trial estimate,76,6.13507
+"overall, eligible",trial estimate,77,1.79386
+"overall, eligible",trial estimate,78,0.99828
+"overall, eligible",trial estimate,79,6.62235
+"overall, eligible",trial estimate,80,8.40491
+"overall, eligible",trial estimate,81,3.66475
+"overall, eligible",trial estimate,82,8.52705
+"overall, eligible",trial estimate,83,1.59106
+"overall, eligible",trial estimate,84,1.6834
+"overall, eligible",trial estimate,85,2.62411
+"overall, eligible",trial estimate,86,9.35947
+"overall, eligible",trial estimate,87,2.16892
+"overall, eligible",trial estimate,88,6.37326
+"overall, eligible",trial estimate,89,8.62269
+"overall, eligible",trial estimate,90,8.13573
+"overall, eligible",trial estimate,91,7.56068
+"overall, eligible",trial estimate,92,8.35224
+"overall, eligible",trial estimate,93,11.7612
+"overall, eligible",trial estimate,94,1.57858
+"overall, eligible",trial estimate,95,8.04682
+"overall, eligible",trial estimate,96,7.3504
+"overall, eligible",trial estimate,97,2.98837
+"overall, eligible",trial estimate,98,8.04314
+"overall, eligible",trial estimate,99,1.54389

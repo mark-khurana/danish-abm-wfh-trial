@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Direct and indirect effects of working from home: code and aggregate results"
+type: software
+license: MIT
+authors: &authors
+  - {family-names: Khurana, given-names: Mark P.}
+  - {family-names: Curran-Sebastian, given-names: Jacob}
+  - {family-names: Morgenstern, given-names: Christian}
+  - {family-names: Scheidwasser, given-names: Neil}
+  - {family-names: Sloth, given-names: Mathilde Marie Brünnich}
+  - {family-names: Boilesen, given-names: Morten Rahbæk}
+  - {family-names: Juul, given-names: Jonas L.}
+  - {family-names: Møller, given-names: Frederik T.}
+  - {family-names: Jokelainen, given-names: Pikka}
+  - {family-names: Rasmussen, given-names: Morten}
+  - {family-names: Stegger, given-names: Marc}
+  - {family-names: Duchêne, given-names: David A.}
+  - {family-names: Mortensen, given-names: Laust H.}
+  - {family-names: Krause, given-names: Tyra G.}
+  - {family-names: Bhatt, given-names: Samir}
+preferred-citation:
+  type: article
+  title: "Direct and indirect effects of working from home on SARS-CoV-2 infection: a target trial emulation in a national agent-based model"
+  authors: *authors
