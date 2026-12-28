@@ -6,18 +6,6 @@ A randomized trial of working from home, emulated in an agent-based model of all
 
 Code and results for **Direct and indirect effects of working from home on SARS-CoV-2 infection: a target trial emulation in a national agent-based model**.
 
-## What we found
-
-At 50% coverage, 6% of residents of intervention municipalities were assigned to work from home.
-
-| | |
-|---|---|
-| **12%** | of all infections in these municipalities were averted (95% simulation interval 10 to 15) |
-| **78%** | of the averted infections were among people *not* assigned to work from home (75 to 80) |
-| **59%** | was the size of the reduction in control municipalities, where nobody was assigned, relative to that in intervention municipalities (49 to 71) |
-
-![Direct and indirect effects, and protection by income](docs/fig2_effects_income.png)
-
 ## Try it
 
 You need Python 3.10 or later. No data access is required: the demo runs on an invented population.
